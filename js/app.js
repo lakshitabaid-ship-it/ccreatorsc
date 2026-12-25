@@ -28,7 +28,11 @@
     addBooking: function (b) { this.state.bookings.unshift(b); if (this.state.plan) this.state.plan.used += 1; this.save(); },
     addCampaign: function (c) { this.state.campaigns.unshift(c); this.save(); },
 
-    inr: function (n) { return "\u20b9" + Number(n).toLocaleString("en-IN"); },
+   inr: function (n) { return "₹" + String(Number(n)); },
+perBooking: function (price, count) {
+  var value = Number(price) / Number(count);
+  return "₹" + (Number.isInteger(value) ? String(value) : value.toFixed(2));
+},
     followers: function (n) { return n >= 100000 ? (n / 100000).toFixed(1) + "L" : n >= 1000 ? (n / 1000).toFixed(1) + "k" : String(n); },
     initials: function (name) { return name.split(" ").map(function (w) { return w[0]; }).slice(0, 2).join("").toUpperCase(); },
     gradient: function (id) {
@@ -67,7 +71,7 @@
           (p.badge ? '<div class="plan-badge">' + p.badge + '</div>' : '') +
           '<h3>Book ' + p.count + ' creators</h3><div class="plan-name">' + p.name + ' plan</div>' +
           '<div class="plan-price"><span class="amt">' + CCC.inr(p.price) + '</span><span class="per">for 12 months</span></div>' +
-          '<div class="plan-unit">' + CCC.inr(Math.round(p.price / p.count)) + ' per booking</div>' +
+          '<div class="plan-unit">' +CCC.perBooking(p.price, p.count) + ' per booking</div>' +
           '<p class="plan-tag">' + p.tagline + '</p>' +
           '<ul class="plan-list">' + p.benefits.map(function (b) { return "<li>" + b + "</li>"; }).join("") + '</ul>' +
           '<button class="btn ' + (isCur ? "btn-outline" : "btn-red") + ' btn-block" data-plan="' + p.id + '"' + (isCur ? " disabled" : "") + '>' +
