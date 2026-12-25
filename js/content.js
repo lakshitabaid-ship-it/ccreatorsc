@@ -29,7 +29,7 @@ const PLANS = [
     aiDays: 30
   },
   {
-    id: "growth", name: "Growth", count: 5, price: 10000, badge: "Most popular",
+    id: "growth", name: "Growth", count: 5, price: 7500, badge: "Most popular",
     tagline: "For brands running regular regional campaigns",
     benefits: [
       "Full roster access for 12 months",
