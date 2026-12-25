@@ -3,7 +3,7 @@
 /* ---------- Subscription plans (demo pricing) ---------- */
 const PLANS = [
   {
-    id: "individual", name: "Individual", count: 1, price: 1,999, badge: "",
+    id: "individual", name: "Individual", count: 1, price: 1999, badge: "",
     tagline: "Get started with one carefully chosen regional creator",
     benefits: [
       "Full roster access for 12 months",
@@ -16,7 +16,7 @@ const PLANS = [
     aiDays: 20
   },
   {
-    id: "starter", name: "Starter", count: 3, price: 4,999, badge: "",
+    id: "starter", name: "Starter", count: 3, price: 4999, badge: "",
     tagline: "Try regional creator marketing with low commitment",
     benefits: [
       "Full roster access for 12 months",
@@ -29,7 +29,7 @@ const PLANS = [
     aiDays: 30
   },
   {
-    id: "growth", name: "Growth", count: 5, price: 7,499, badge: "Most popular",
+    id: "growth", name: "Growth", count: 5, price: 7499, badge: "Most popular",
     tagline: "For brands running regular regional campaigns",
     benefits: [
       "Full roster access for 12 months",
@@ -43,7 +43,7 @@ const PLANS = [
     aiDays: 60
   },
   {
-    id: "scale", name: "Scale", count: 10, price: 12,999, badge: "Best value",
+    id: "scale", name: "Scale", count: 10, price: 12999, badge: "Best value",
     tagline: "Lowest cost per booking for multi-city and always-on campaigns",
     benefits: [
       "Full roster access for 12 months",
