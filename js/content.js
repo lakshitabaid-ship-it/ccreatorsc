@@ -1,5 +1,20 @@
 /* ---------- Subscription plans (demo pricing) ---------- */
+
+/* ---------- Subscription plans (demo pricing) ---------- */
 const PLANS = [
+  {
+    id: "individual", name: "Individual", count: 1, price: 2000, badge: "",
+    tagline: "Get started with one carefully chosen regional creator",
+    benefits: [
+      "Full roster access for 12 months",
+      "Book any 1 creator, anytime within 1 year",
+      "CCC contract and payment protection on your booking",
+      "Transparent creator rate cards",
+      "Campaign summary report",
+      "AI Marketing Consultant: 20-day access"
+    ],
+    aiDays: 20
+  },
   {
     id: "starter", name: "Starter", count: 3, price: 5000, badge: "",
     tagline: "Try regional creator marketing with low commitment",
@@ -37,12 +52,11 @@ const PLANS = [
       "Priority matching and early access to new creators",
       "Quarterly strategy call with a CCC marketer",
       "Detailed performance report per booking",
-      "AI Marketing Consultant: 90-day access"
+      "AI Marketing Consultant: 120-day access"
     ],
-    aiDays: 90
+    aiDays: 120
   }
 ];
-
 /* ---------- AI Marketing Consultant: sample regional knowledge (demo data) ---------- */
 const AI_REGIONS = {
   hubballi: {
