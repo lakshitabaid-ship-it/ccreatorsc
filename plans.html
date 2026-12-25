@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plans | CCC</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="plans">
+<div id="site-header"></div>
+<section class="page-hero">
+  <svg class="hero-rings" viewBox="0 0 540 540" aria-hidden="true"><circle cx="270" cy="270" r="250" fill="none" stroke="#fff" stroke-width="20"/><circle cx="270" cy="270" r="188" fill="none" stroke="#fff" stroke-width="20"/><circle cx="270" cy="270" r="124" fill="#ED1C24"/></svg>
+  <div class="container"><h1>Plans and pricing</h1><p>Subscribe to unlock the full creator roster and a fixed number of bookings you can use at any time within 12 months.</p></div>
+</section>
+<section class="section" style="padding-bottom:40px;">
+  <div class="container">
+    <div class="plans" id="plansHost"></div>
+    <p class="fineprint">Demo pricing. The plan fee covers roster access and booking slots. Creator fees are quoted for each booking and paid through CCC with payment protection. Clicking Subscribe Now activates the plan instantly in this demo; no payment is taken.</p>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head"><h2>Compare plans</h2></div>
+    <div class="table-scroll"><table class="compare">
+      <thead><tr><th>Feature</th><th>Starter</th><th>Growth</th><th>Scale</th></tr></thead>
+      <tbody>
+        <tr><td>Plan price (12 months)</td><td>₹5,000</td><td>₹10,000</td><td>₹13,000</td></tr>
+        <tr><td>Creator bookings included</td><td>3</td><td>5</td><td>10</td></tr>
+        <tr><td>Effective cost per booking</td><td>₹1,667</td><td>₹2,000</td><td>₹1,300</td></tr>
+        <tr><td>Full roster access</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
+        <tr><td>Contract and payment protection</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
+        <tr><td>Priority matching</td><td>No</td><td class="y">Yes</td><td class="y">Yes + early access</td></tr>
+        <tr><td>Shortlist assistance</td><td>No</td><td class="y">Yes</td><td class="y">Yes</td></tr>
+        <tr><td>Dedicated campaign coordinator</td><td>No</td><td>No</td><td class="y">Yes</td></tr>
+        <tr><td>Strategy call with a CCC marketer</td><td>No</td><td>No</td><td class="y">Quarterly</td></tr>
+        <tr><td>Report per booking</td><td>Summary</td><td>Detailed</td><td>Detailed</td></tr>
+        <tr><td>AI Marketing Consultant access</td><td>30 days</td><td>60 days</td><td>90 days</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+<section class="section">
+  <div class="container" style="max-width:820px;">
+    <div class="section-head center"><h2>Plan questions</h2></div>
+    <div class="faq">
+      <details><summary>What counts as one booking?</summary><p>One creator booked for one campaign deliverable set (for example a reel, a story set or a YouTube integration), confirmed by CCC.</p></details>
+      <details><summary>Do unused bookings expire?</summary><p>Bookings can be used at any time within 12 months of activating your plan.</p></details>
+      <details><summary>Do I need a plan for campaign management or the AI consultant?</summary><p>No. Campaign management and the AI consultant are separate services. Roster plans simply include AI consultant access as a bonus.</p></details>
+    </div>
+    <div style="text-align:center;margin-top:26px;"><a class="btn btn-outline" href="campaign-management.html">Need us to run the whole campaign?</a></div>
+  </div>
+</section>
+<div id="site-footer"></div>
+<script src="js/creators.js"></script>
+<script src="js/content.js"></script>
+<script src="js/app.js"></script>
+<script>CCC.renderPlans(document.getElementById("plansHost"));</script>
+</body>
+</html>
